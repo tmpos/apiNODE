@@ -1,0 +1,229 @@
+html.dark, body {
+  margin: 0;
+  min-height: 100%;
+  background: #090d12;
+  color: #cbd5e1;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font: inherit; }
+
+.min-h-screen { min-height: 100vh; }
+.fixed { position: fixed; }
+.sticky { position: sticky; }
+.absolute { position: absolute; }
+.relative { position: relative; }
+.inset-y-0 { top: 0; bottom: 0; }
+.inset-x-4 { left: 1rem; right: 1rem; }
+.left-0 { left: 0; }
+.bottom-4 { bottom: 1rem; }
+.top-0 { top: 0; }
+.z-40 { z-index: 40; }
+.z-30 { z-index: 30; }
+.hidden { display: none; }
+.block { display: block; }
+.inline { display: inline; }
+.inline-flex { display: inline-flex; }
+.flex { display: flex; }
+.grid { display: grid; }
+.min-w-0 { min-width: 0; }
+.w-64 { width: 16rem; }
+.w-full { width: 100%; }
+.w-9 { width: 2.25rem; }
+.h-16 { height: 4rem; }
+.h-9 { height: 2.25rem; }
+.max-w-md { max-width: 28rem; }
+.max-w-lg { max-width: 32rem; }
+.max-w-xl { max-width: 36rem; }
+.max-w-3xl { max-width: 48rem; }
+.max-w-\[1600px\] { max-width: 1600px; }
+.min-w-64 { min-width: 16rem; }
+.min-w-80 { min-width: 20rem; }
+.flex-1 { flex: 1 1 0%; }
+.flex-wrap { flex-wrap: wrap; }
+.items-center { align-items: center; }
+.items-start { align-items: flex-start; }
+.items-end { align-items: flex-end; }
+.justify-between { justify-content: space-between; }
+.justify-end { justify-content: flex-end; }
+.justify-center { justify-content: center; }
+.place-items-center { place-items: center; }
+.self-end { align-self: flex-end; }
+.gap-1 { gap: .25rem; }
+.gap-2 { gap: .5rem; }
+.gap-3 { gap: .75rem; }
+.gap-4 { gap: 1rem; }
+.gap-5 { gap: 1.25rem; }
+.gap-6 { gap: 1.5rem; }
+.space-y-1 > * + * { margin-top: .25rem; }
+.space-y-4 > * + * { margin-top: 1rem; }
+.divide-y > * + * { border-top: 1px solid #22303d; }
+.overflow-hidden { overflow: hidden; }
+.overflow-auto, .overflow-x-auto { overflow: auto; }
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.whitespace-pre-wrap { white-space: pre-wrap; }
+
+.mx-auto { margin-left: auto; margin-right: auto; }
+.mt-1 { margin-top: .25rem; }
+.mt-2 { margin-top: .5rem; }
+.mt-3 { margin-top: .75rem; }
+.mt-4 { margin-top: 1rem; }
+.mt-5 { margin-top: 1.25rem; }
+.mt-6 { margin-top: 1.5rem; }
+.mt-8 { margin-top: 2rem; }
+.mb-3 { margin-bottom: .75rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-5 { margin-bottom: 1.25rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+.ml-auto { margin-left: auto; }
+
+.p-0 { padding: 0; }
+.p-2 { padding: .5rem; }
+.p-3 { padding: .75rem; }
+.p-4 { padding: 1rem; }
+.p-5 { padding: 1.25rem; }
+.p-6 { padding: 1.5rem; }
+.p-8 { padding: 2rem; }
+.p-12 { padding: 3rem; }
+.px-2 { padding-left: .5rem; padding-right: .5rem; }
+.px-2\.5 { padding-left: .625rem; padding-right: .625rem; }
+.px-3 { padding-left: .75rem; padding-right: .75rem; }
+.px-4 { padding-left: 1rem; padding-right: 1rem; }
+.px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+.py-0\.5 { padding-top: .125rem; padding-bottom: .125rem; }
+.py-1 { padding-top: .25rem; padding-bottom: .25rem; }
+.py-1\.5 { padding-top: .375rem; padding-bottom: .375rem; }
+.py-12 { padding-top: 3rem; padding-bottom: 3rem; }
+.py-14 { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+.py-16 { padding-top: 4rem; padding-bottom: 4rem; }
+.pb-2 { padding-bottom: .5rem; }
+.pt-6 { padding-top: 1.5rem; }
+
+.border { border: 1px solid #22303d; }
+.border-b { border-bottom: 1px solid #22303d; }
+.border-r { border-right: 1px solid #22303d; }
+.border-line { border-color: #22303d; }
+.border-line\/70 { border-color: rgba(34, 48, 61, .7); }
+.border-rose-500\/20 { border-color: rgba(244, 63, 94, .2); }
+.border-rose-500\/30 { border-color: rgba(244, 63, 94, .3); }
+.border-brand\/20 { border-color: rgba(45, 212, 191, .2); }
+
+.rounded { border-radius: .25rem; }
+.rounded-lg { border-radius: .5rem; }
+.rounded-xl { border-radius: .75rem; }
+.rounded-2xl { border-radius: 1rem; }
+.rounded-full { border-radius: 999px; }
+
+.bg-ink { background: #090d12; }
+.bg-panel { background: #111820; }
+.bg-\[\#0c1218\] { background: #0c1218; }
+.bg-\[\#0d141b\] { background: #0d141b; }
+.bg-brand { background: #2dd4bf; }
+.bg-brand\/5 { background: rgba(45, 212, 191, .05); }
+.bg-brand\/10 { background: rgba(45, 212, 191, .1); }
+.bg-emerald-500\/10 { background: rgba(16, 185, 129, .1); }
+.bg-rose-500\/10 { background: rgba(244, 63, 94, .1); }
+.bg-amber-500\/15 { background: rgba(245, 158, 11, .15); }
+.bg-black\/20 { background: rgba(0, 0, 0, .2); }
+.bg-black\/30 { background: rgba(0, 0, 0, .3); }
+.bg-white\/\[\.02\] { background: rgba(255, 255, 255, .02); }
+.bg-ink\/90 { background: rgba(9, 13, 18, .9); }
+
+.text-white { color: #fff; }
+.text-ink { color: #07110f; }
+.text-slate-200 { color: #e2e8f0; }
+.text-slate-300 { color: #cbd5e1; }
+.text-slate-400 { color: #94a3b8; }
+.text-slate-500 { color: #64748b; }
+.text-slate-600 { color: #475569; }
+.text-brand { color: #2dd4bf; }
+.text-emerald-300 { color: #6ee7b7; }
+.text-emerald-400 { color: #34d399; }
+.text-rose-300 { color: #fda4af; }
+.text-rose-400 { color: #fb7185; }
+.text-amber-400 { color: #fbbf24; }
+
+.text-\[10px\] { font-size: 10px; }
+.text-xs { font-size: .75rem; }
+.text-sm { font-size: .875rem; }
+.text-lg { font-size: 1.125rem; }
+.text-xl { font-size: 1.25rem; }
+.text-2xl { font-size: 1.5rem; }
+.text-3xl { font-size: 1.875rem; }
+.font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.font-semibold { font-weight: 600; }
+.font-bold, .font-black { font-weight: 800; }
+.uppercase { text-transform: uppercase; }
+.tracking-widest { letter-spacing: .12em; }
+.leading-6 { line-height: 1.5rem; }
+.text-center { text-align: center; }
+
+.antialiased { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+.backdrop-blur { backdrop-filter: blur(8px); }
+.transition { transition: .15s ease; }
+.hover\:bg-white\/\[\.02\]:hover { background: rgba(255, 255, 255, .02); }
+.hover\:text-brand:hover { color: #2dd4bf; }
+.hover\:text-white:hover { color: #fff; }
+.hover\:text-rose-300:hover { color: #fda4af; }
+
+.grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.md\:grid-cols-2, .md\:grid-cols-3, .md\:grid-cols-\[1fr_1fr_auto\], .md\:grid-cols-\[1fr_1fr_1fr_auto\], .md\:grid-cols-\[1fr_2fr_auto\],
+.lg\:grid-cols-2, .xl\:grid-cols-\[1\.5fr_1fr\] { grid-template-columns: 1fr; }
+
+@media (min-width: 768px) {
+  .md\:p-8 { padding: 2rem; }
+  .md\:px-8 { padding-left: 2rem; padding-right: 2rem; }
+  .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .md\:grid-cols-\[1fr_1fr_auto\] { grid-template-columns: 1fr 1fr auto; }
+  .md\:grid-cols-\[1fr_1fr_1fr_auto\] { grid-template-columns: 1fr 1fr 1fr auto; }
+  .md\:grid-cols-\[1fr_2fr_auto\] { grid-template-columns: 1fr 2fr auto; }
+}
+
+@media (min-width: 1024px) {
+  .lg\:block { display: block; }
+  .lg\:hidden { display: none; }
+  .lg\:flex { display: flex; }
+  .lg\:ml-64 { margin-left: 16rem; }
+  .lg\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1280px) {
+  .xl\:grid-cols-\[1\.5fr_1fr\] { grid-template-columns: 1.5fr 1fr; }
+  .xl\:grid-cols-\[1fr_1fr\] { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 1023px) {
+  #sidebar:not(.hidden) { display: block; }
+  main { margin-left: 0; }
+}
+
+dialog {
+  color: #cbd5e1;
+}
+
+.card, .table-wrap, dialog {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .14);
+}
+
+.w-8 { width: 2rem; }
+.h-8 { height: 2rem; }
+.h-full { height: 100%; }
+.aspect-video { aspect-ratio: 16 / 9; }
+.top-3 { top: .75rem; }
+.left-3 { left: .75rem; }
+.z-10 { z-index: 10; }
+.bg-black\/70 { background: rgba(0, 0, 0, .7); }
+.object-contain { object-fit: contain; }
+.object-cover { object-fit: cover; }
+
+@media (min-width: 1024px) {
+  .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1280px) {
+  .xl\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
